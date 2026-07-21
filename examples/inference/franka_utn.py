@@ -52,10 +52,7 @@ ZED_CAMERA_DICT = None
 
 INCLUDE_DEPTH = False
 
-DIGIT_DICT = {
-    "digit_right_left": "D21154",
-    "digit_right_right": "D21296"
-}
+DIGIT_DICT = None
 
 
 INSTRUCTION = "pick up cube"

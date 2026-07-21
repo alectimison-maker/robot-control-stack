@@ -1,7 +1,7 @@
 {
-  "vlagents_host": "10.42.0.226",
-  "vlagents_port": 20000,
-  "vlagents_model": "tb_agent",
+  "vlagents_host": "172.29.5.11", 
+  "vlagents_port": 20025,
+  "vlagents_model": "lerobot",
   "instruction": "pick up cube",
   "robot_keys": [
     "right"

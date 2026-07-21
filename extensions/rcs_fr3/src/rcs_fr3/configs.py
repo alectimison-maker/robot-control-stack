@@ -26,7 +26,7 @@ class DefaultFR3HardwareEnv(RCSFR3ConfigEnvCreator):
             speed_factor=0.1,
             async_control=False,
             tcp_offset_configured_in_desk=True,
-            ignore_realtime=False,
+            ignore_realtime=True,
             tcp_offset=common.Pose(common.FrankaHandTCPOffset()),
             attachment_site="attachment_site",
             kinematic_model_path=fr3.mjcf_model_path,
